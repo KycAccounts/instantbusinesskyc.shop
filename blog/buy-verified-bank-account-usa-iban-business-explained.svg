@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="USA, IBAN or Business: Which Verified Bank Account Fits You? — Instant Business KYC">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#161800"/><stop offset="100%" stop-color="#71790c"/>
+    </linearGradient>
+    <linearGradient id="lime" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e4f225"/><stop offset="100%" stop-color="#8cb460"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="1060" cy="90" r="170" fill="#e4f225" opacity="0.12"/>
+  <g transform="translate(1060,110) scale(1.9) translate(-32,-32)"><path d="M36 4 L14 36 L28 36 L24 60 L48 26 L32 26 Z" fill="#e4f225"/></g>
+  <text x="72" y="96" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="bold" fill="#e4f225" letter-spacing="5">INSTANT BUSINESS KYC · GUIDES</text>
+  <rect x="72" y="122" width="120" height="5" fill="#24e9f2"/>
+  <text x="72" y="210" font-family="Arial, Helvetica, sans-serif" font-size="52" font-weight="bold" fill="#FFFFFF">USA, IBAN or Business:</text>
+  <text x="72" y="278" font-family="Arial, Helvetica, sans-serif" font-size="52" font-weight="bold" fill="#FFFFFF">Which Account Fits You?</text>
+  <text x="72" y="336" font-family="Arial, Helvetica, sans-serif" font-size="26" fill="#E8F5C8">Three accounts, three jobs — pick the right one in minutes.</text>
+  <g>
+    <rect x="72" y="390" width="320" height="170" rx="20" fill="#FFFFFF"/>
+    <text x="100" y="440" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#71790c">USA BANK</text>
+    <text x="100" y="500" font-family="Georgia, serif" font-size="44" font-weight="bold" fill="#161800">$200</text>
+    <text x="100" y="536" font-family="Arial, sans-serif" font-size="22" fill="#118186">1–6 hours</text>
+    <rect x="412" y="390" width="320" height="170" rx="20" fill="#FFFFFF"/>
+    <text x="440" y="440" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#71790c">SEPA IBAN</text>
+    <text x="440" y="500" font-family="Georgia, serif" font-size="44" font-weight="bold" fill="#161800">$225</text>
+    <text x="440" y="536" font-family="Arial, sans-serif" font-size="22" fill="#118186">3–12 hours</text>
+    <rect x="752" y="390" width="320" height="170" rx="20" fill="url(#lime)"/>
+    <text x="780" y="440" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#161800">BUSINESS</text>
+    <text x="780" y="500" font-family="Georgia, serif" font-size="44" font-weight="bold" fill="#161800">$320</text>
+    <text x="780" y="536" font-family="Arial, sans-serif" font-size="22" fill="#161800">4–12 hours</text>
+  </g>
+</svg>

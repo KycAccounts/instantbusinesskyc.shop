@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Instant Business KYC — bank">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#161800"/><stop offset="100%" stop-color="#71790c"/>
+    </linearGradient>
+    <linearGradient id="lime" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e4f225"/><stop offset="100%" stop-color="#8cb460"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="1020" cy="110" r="260" fill="#FFFFFF" opacity="0.05"/>
+  <circle cx="1020" cy="110" r="180" fill="#FFFFFF" opacity="0.05"/>
+  <circle cx="1020" cy="110" r="100" fill="#e4f225" opacity="0.16"/>
+  <g transform="translate(1020,130) scale(2.2) translate(-32,-32)"><path d="M14 26 h36 a4 4 0 0 1 4 4 v20 a4 4 0 0 1 -4 4 H14 a4 4 0 0 1 -4 -4 V30 a4 4 0 0 1 4 -4 Z" fill="#e4f225"/><path d="M24 26 v-3 a8 8 0 0 1 16 0 v3" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/><rect x="28" y="34" width="8" height="7" rx="1.5" fill="#161800"/><rect x="10" y="38" width="44" height="2.5" fill="#161800" opacity="0.45"/></g><circle cx="1090" cy="210" r="34" fill="#24e9f2"/><path d="M1074.7 210 l10.88 10.88 l21.08 -23.799999999999997" fill="none" stroke="#161800" stroke-width="5.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="72" y="96" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="bold" fill="#e4f225" letter-spacing="6">INSTANT BUSINESS KYC</text>
+  <rect x="72" y="122" width="120" height="5" fill="#24e9f2"/>
+  <text x="72" y="330" font-family="Arial, Helvetica, sans-serif" font-size="66" font-weight="bold" fill="#FFFFFF" letter-spacing="-1">Verified Bank</text>
+  <text x="72" y="408" font-family="Arial, Helvetica, sans-serif" font-size="66" font-weight="bold" fill="#FFFFFF" letter-spacing="-1">Accounts</text>
+  <text x="72" y="492" font-family="Arial, Helvetica, sans-serif" font-size="27" fill="#E8F5C8" opacity="0.92">USA · UK · SEPA IBAN · Business checking</text>
+  <rect x="72" y="520" width="1056" height="1" fill="#FFFFFF" opacity="0.25"/>
+  <text x="72" y="572" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="bold" fill="#FFFFFF">instantbusinesskyc.shop</text>
+</svg>
